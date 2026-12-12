@@ -1,0 +1,2404 @@
+[
+  {
+    "id": "u1-q1",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 1,
+    "question": "Which of the following is a non-primitive data structure?",
+    "options": [
+      "Integer",
+      "Character",
+      "Array",
+      "float"
+    ],
+    "correctIndex": 2,
+    "explanation": "Arrays are non-primitive (derived) data structures, whereas int, char, and float are primitive types.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q2",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 2,
+    "question": "What is the main advantage of passing a pointer to a function?",
+    "options": [
+      "It prevents modification of variables",
+      "It allows the function to access and modify the original variable",
+      "It creates a constant variable",
+      "It eliminates the need for parameters"
+    ],
+    "correctIndex": 1,
+    "explanation": "Passing a pointer (call by reference) lets the function dereference the address and modify the caller's original variable.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q3",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 3,
+    "question": "Which of the following is a common operation performed on a data structure?",
+    "options": [
+      "Compilation",
+      "Traversal",
+      "Linking",
+      "Debugging"
+    ],
+    "correctIndex": 1,
+    "explanation": "Traversal—visiting each element systematically—is a fundamental data structure operation alongside insertion, deletion, searching, and sorting.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q4",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 4,
+    "question": "Which of the following correctly initializes an array with all elements set to 0?",
+    "options": [
+      "int arr[5] = {};",
+      "int arr[5] = null;",
+      "int arr[5] = {0};",
+      "int arr[5] = 0;"
+    ],
+    "correctIndex": 2,
+    "explanation": "In standard C, `int arr[5] = {0};` initializes the first element to 0 and automatically zero-initializes all remaining elements.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q5",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 5,
+    "question": "If int arr[5] and int *ptr = arr;, what does *(ptr + 2) give?",
+    "options": [
+      "Address of arr[2]",
+      "Compiler error",
+      "Value of arr[0] plus 2",
+      "Value of arr[2]"
+    ],
+    "correctIndex": 3,
+    "explanation": "`ptr + 2` points to `arr[2]`, so dereferencing it with `*(ptr + 2)` yields the value stored at `arr[2]`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q6",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 6,
+    "question": "What is the key difference between an array name and a pointer variable pointing to the same array?",
+    "options": [
+      "There is no difference at all",
+      "The array name is a constant address; the pointer variable can be reassigned",
+      "The pointer variable cannot be incremented",
+      "The array name can be reassigned; the pointer cannot"
+    ],
+    "correctIndex": 1,
+    "explanation": "An array name decays to a constant pointer to its first element (cannot be reassigned), whereas a pointer variable can be reassigned.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q7",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 7,
+    "question": "What does the declaration int *arr[5]; represent?",
+    "options": [
+      "An array of 5 pointers, each pointing to an integer",
+      "A pointer to an array of 5 integers",
+      "A 2D array of integers",
+      "A single pointer to 5 integers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because `[]` has higher precedence than `*`, `int *arr[5];` declares an array of 5 pointers to `int`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q8",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 8,
+    "question": "What happens when you access arr[10] for int arr[10]; in C?",
+    "options": [
+      "Compiler error",
+      "Returns 0",
+      "Undefined behavior (no bounds checking)",
+      "Program terminates immediately with a clear error message"
+    ],
+    "correctIndex": 2,
+    "explanation": "C performs no automatic array bounds checking; accessing `arr[10]` in a 10-element array (`0..9`) causes undefined behavior.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q9",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 9,
+    "question": "Array of pointers to strings (e.g., char *names[3] = {\"Ravi\", \"Anjali\", \"Kiran\"};) is\ncommonly used because:",
+    "options": [
+      "It forces all strings to be the same length",
+      "It allows storing strings of different lengths efficiently, without wasting memory",
+      "It is the only way to store strings in C",
+      "It automatically sorts the strings alphabetically"
+    ],
+    "correctIndex": 1,
+    "explanation": "An array of `char *` pointers stores only the starting addresses of variable-length string literals, avoiding fixed-width padding waste.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q10",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 10,
+    "question": "How is the element at row 2, column 3 (0-indexed) accessed in a 2D array int arr[5][5];?",
+    "options": [
+      "arr[2,3]",
+      "arr[3][2]",
+      "arr[2][3]",
+      "arr(2)(3)"
+    ],
+    "correctIndex": 2,
+    "explanation": "In C, 2D arrays use `[row][column]` 0-based indexing, so row 2, column 3 is `arr[2][3]`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q11",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 11,
+    "question": "Which of the following operations can be performed on structures?",
+    "options": [
+      "Arithmetic operations",
+      "Increment/decrement operations",
+      "Assignment operations",
+      "Bitwise operations"
+    ],
+    "correctIndex": 2,
+    "explanation": "C allows assigning one structure variable to another of the same type (`s1 = s2`), but not arithmetic, bitwise, or `++`/`--` operations.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q12",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 12,
+    "question": "What is the purpose of the typedef keyword in structures?",
+    "options": [
+      "To declare a global structure.",
+      "To create an alias for a structure type",
+      "To define the size of a structure",
+      "To automatically allocate memory for a structure."
+    ],
+    "correctIndex": 1,
+    "explanation": "`typedef` creates a type alias (e.g., `typedef struct ... Alias;`) so variables can be declared without repeating `struct`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q13",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 13,
+    "question": "struct Date {\nint day;\nint month;\nint year;\n};\nstruct Date d;\nWhich statement assigns 21 to day?",
+    "options": [
+      "d->day = 21;",
+      "Date.day = 21;",
+      "d.day = 21;",
+      "day.d = 21;"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because `d` is a structure variable (not a pointer), its `day` member is accessed using the dot operator: `d.day = 21;`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q14",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 14,
+    "question": "Which of the following is NOT allowed for structure variables in C?",
+    "options": [
+      "Assignment",
+      "Passing to a function",
+      "Returning from a function",
+      "Direct comparison using =="
+    ],
+    "correctIndex": 3,
+    "explanation": "C does not support direct `==` or `!=` comparison on structure variables due to possible padding bytes; members must be compared individually.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q15",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 15,
+    "question": "If a structure contains an array as a member, the array can be accessed using:",
+    "options": [
+      "Structure member operator.",
+      "Pointer operator * only",
+      "Address operator & only",
+      "Scope resolution operator ::"
+    ],
+    "correctIndex": 0,
+    "explanation": "An array inside a structure variable is accessed via the structure member operator (`.`, e.g., `s.arr[i]`).",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q16",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 16,
+    "question": "Which of the following is the correct declaration of an array of structures in C?",
+    "options": [
+      "struct Student s[10];",
+      "struct Student s;",
+      "struct Student *s;",
+      "array struct Student s[10];"
+    ],
+    "correctIndex": 0,
+    "explanation": "`struct Student s[10];` declares an array of 10 `struct Student` elements.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q17",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 17,
+    "question": "Consider the following declaration:\nstruct Student {\nint rollno;\nchar name[20];\n};\nstruct Student s[5];\nWhich statement is used to access the rollno of the third student?",
+    "options": [
+      "s.rollno[2]",
+      "s[3].rollno",
+      "s[2].rollno",
+      "s.rollno(2)"
+    ],
+    "correctIndex": 2,
+    "explanation": "With 0-based indexing, the third student is at index 2, so its `rollno` is `s[2].rollno`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q18",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 18,
+    "question": "Consider the following declaration:\nstruct Student {\nint rollno;\nfloat marks;\n};\nstruct Student s;\nstruct Student *ptr = &s;\nWhich operator is used to access a structure member through ptr?",
+    "options": [
+      ".",
+      "&",
+      "->",
+      "*"
+    ],
+    "correctIndex": 2,
+    "explanation": "When accessing a structure member through a pointer `ptr`, the arrow operator `->` is used (`ptr->rollno`).",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q19",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 19,
+    "question": "Which of the following is equivalent to ptr->rollno?",
+    "options": [
+      "ptr.rollno",
+      "(*ptr).rollno",
+      "*ptr.rollno",
+      "&(ptr.rollno)"
+    ],
+    "correctIndex": 1,
+    "explanation": "`ptr->rollno` is syntactic sugar for dereferencing `ptr` first and then accessing the member: `(*ptr).rollno`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q20",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 20,
+    "question": "What is the major difference between a structure and a union in C?",
+    "options": [
+      "Structure members share the same memory location",
+      "Union members have separate memory locations.",
+      "Structure allocates memory for all members, whereas union shares memory among members",
+      "There is no difference"
+    ],
+    "correctIndex": 2,
+    "explanation": "A `struct` allocates separate memory for every member, whereas a `union` overlays all members in the same shared memory space.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q21",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 21,
+    "question": "Which header file contains the functions used for dynamic memory management in C?",
+    "options": [
+      "<stdio.h>",
+      "<memory.h>",
+      "<malloc.h>",
+      "<stdlib.h>"
+    ],
+    "correctIndex": 3,
+    "explanation": "`malloc()`, `calloc()`, `realloc()`, and `free()` are declared in `<stdlib.h>`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q22",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 22,
+    "question": "Which function initializes the allocated memory to zero?",
+    "options": [
+      "malloc()",
+      "realloc()",
+      "calloc()",
+      "free()"
+    ],
+    "correctIndex": 2,
+    "explanation": "`calloc(n, size)` allocates memory for `n` elements and initializes every byte to zero.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q23",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 23,
+    "question": "Where is dynamically allocated memory generally obtained from?",
+    "options": [
+      "Stack",
+      "Heap",
+      "Register",
+      "ROM"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dynamic memory allocation (`malloc`/`calloc`) allocates blocks from the heap segment at runtime.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q24",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 24,
+    "question": "What does malloc() return when memory allocation fails?",
+    "options": [
+      "0 only",
+      "-1",
+      "NULL",
+      "EOF"
+    ],
+    "correctIndex": 2,
+    "explanation": "If the requested memory cannot be allocated, `malloc()` returns a `NULL` pointer.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q25",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 25,
+    "question": "What does free() do?",
+    "options": [
+      "Allocates memory",
+      "Initializes memory",
+      "Resizes memory",
+      "Releases dynamically allocated memory"
+    ],
+    "correctIndex": 3,
+    "explanation": "`free(ptr)` deallocates a previously allocated heap block so it can be reused.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q26",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 26,
+    "question": "What happens if dynamically allocated memory is not released using free()?",
+    "options": [
+      "Syntax error",
+      "Memory leak may occur",
+      "Program always terminates",
+      "Memory automatically becomes zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Failing to call `free()` on unused dynamic memory leaves it unreachable until program exit, causing a memory leak.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q27",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 27,
+    "question": "Which statement is commonly used to allocate memory for a 2D array using a pointer- to-pointer?",
+    "options": [
+      "a = malloc(rows * sizeof(int *));",
+      "a = malloc(rows * cols);",
+      "a = malloc(cols * sizeof(int));",
+      "a = malloc(sizeof(rows));"
+    ],
+    "correctIndex": 0,
+    "explanation": "Allocating a 2D array via `int **a` first allocates `rows` row-pointers: `a = malloc(rows * sizeof(int *));`.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q28",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 28,
+    "question": "Which representation is generally more suitable for a polynomial when most coefficients are non-zero?",
+    "options": [
+      "Sparse representation",
+      "Dense representation",
+      "Linked representation only",
+      "Tree representation"
+    ],
+    "correctIndex": 1,
+    "explanation": "When most coefficients are non-zero, a dense array indexed by exponent avoids storing explicit exponent fields.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q29",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 29,
+    "question": "What is the main advantage of sparse polynomial representation?",
+    "options": [
+      "It stores all zero coefficients",
+      "It requires more memory",
+      "It saves memory by storing only non-zero terms",
+      "It can store only constant terms"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sparse representation stores `(coefficient, exponent)` pairs only for non-zero terms, saving memory on high-degree sparse polynomials.",
+    "uncertain": false
+  },
+  {
+    "id": "u1-q30",
+    "unit": 1,
+    "unitTitle": "Pointers, Arrays and Structures",
+    "number": 30,
+    "question": "Which polynomial is best suited for sparse representation?",
+    "options": [
+      "5x⁴ + 3x³ + 2x² + 7x + 1",
+      "x⁵ + 2x⁴ + 3x³ + 4x² + 5x + 6",
+      "7x¹⁰⁰ + 5x² + 3",
+      "x³ + x² + x + 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "`7x¹⁰⁰ + 5x² + 3` has degree 100 but only 3 non-zero terms, making sparse representation far more space-efficient.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q1",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 1,
+    "question": "What is a stack in data structures?",
+    "options": [
+      "A LIFO (Last In First Out) structure",
+      "A FIFO (First In First Out) structure",
+      "A random access structure",
+      "A hierarchical tree structure"
+    ],
+    "correctIndex": 0,
+    "explanation": "A stack follows Last In, First Out (LIFO): the most recently pushed element is popped first.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q2",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 2,
+    "question": "The operation used to insert an element into a stack is called:",
+    "options": [
+      "Push",
+      "Pop",
+      "Peek",
+      "Insert"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inserting an element onto the top of a stack is called `Push`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q3",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 3,
+    "question": "Which of the following is NOT a typical application of a stack?",
+    "options": [
+      "Evaluation of arithmetic expressions",
+      "Managing function calls (recursion)",
+      "Undo operation in editors",
+      "Breadth First Search (BFS) traversal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Breadth First Search (BFS) uses a Queue (FIFO), whereas expression evaluation, recursion, and undo use a Stack.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q4",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 4,
+    "question": "In an array-based (0-indexed) implementation, what is the value of 'top' for an empty stack?",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "NULL"
+    ],
+    "correctIndex": 2,
+    "explanation": "In a 0-indexed array stack, `top = -1` indicates that no elements are currently stored (empty stack).",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q5",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 5,
+    "question": "In an array-based stack of maximum size MAX (0-indexed), which condition indicates stack overflow?",
+    "options": [
+      "top == -1",
+      "top == 0",
+      "top == MAX – 1",
+      "top == MAX"
+    ],
+    "correctIndex": 2,
+    "explanation": "With valid indices `0` to `MAX - 1`, the stack is full (overflow condition on next push) when `top == MAX - 1`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q6",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 6,
+    "question": "If the stack contains 10, 20, 30 with 30 at the top, which element will be removed first?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "None"
+    ],
+    "correctIndex": 2,
+    "explanation": "Since `30` is at the top of the stack, LIFO order removes `30` first.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q7",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 7,
+    "question": "If top = -1, the stack is:",
+    "options": [
+      "Full",
+      "Partially full",
+      "Empty",
+      "Overflowed"
+    ],
+    "correctIndex": 2,
+    "explanation": "`top = -1` signifies an empty stack.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q8",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 8,
+    "question": "Which of the following is a suitable structure declaration for an integer stack?",
+    "options": [
+      "struct stack { int top; int data[10]; };",
+      "struct stack { float top; char data; };",
+      "struct stack { int front; int rear; };",
+      "struct stack { char top; };"
+    ],
+    "correctIndex": 0,
+    "explanation": "An integer stack struct needs an integer array for data and an integer `top` index: `struct stack { int top; int data[10]; };`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q9",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 9,
+    "question": "Which of the following operations is not typically associated with a stack?",
+    "options": [
+      "PUSH",
+      "POP",
+      "DISPLAY",
+      "DEQUEUE"
+    ],
+    "correctIndex": 3,
+    "explanation": "`DEQUEUE` is a queue operation; stacks use `PUSH`, `POP`, `PEEK`, and `DISPLAY`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q10",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 10,
+    "question": "What is the correct order of elements in a stack after performing the operations push(1), push(2), push(3), and pop()?",
+    "options": [
+      "1, 2, 3",
+      "1, 2",
+      "3, 2",
+      "2, 3"
+    ],
+    "correctIndex": 1,
+    "explanation": "After pushing 1, 2, 3 (bottom-to-top: 1, 2, 3), `pop()` removes 3, leaving `1, 2`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q11",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 11,
+    "question": "Which of the following scenarios is an example of a stack's Last-In-First-Out (LIFO) behavior?",
+    "options": [
+      "A queue where elements are served in the order they arrive.",
+      "Arrangement of plates where the last plate placed on top is the first one removed.",
+      "A line at a ticket counter where people are served in the order they arrive.",
+      "A priority queue where elements are served based on priority."
+    ],
+    "correctIndex": 1,
+    "explanation": "A stack of plates demonstrates LIFO: the last plate placed on top is the first one taken off.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q12",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 12,
+    "question": "When does top value of the stack changes?",
+    "options": [
+      "Before deletion",
+      "While checking underflow",
+      "At the time of deletion",
+      "After deletion"
+    ],
+    "correctIndex": 2,
+    "explanation": "During `pop()`, `top` is decremented as part of the deletion operation (`stack[top--]`). Note: Depending on phrasing, some sources distinguish 'at the time of deletion' vs 'after reading the element'.",
+    "uncertain": true,
+    "uncertainReason": "Textbooks vary slightly between 'At the time of deletion' and 'After deletion' depending on whether deletion refers to the whole pop() step or reading stack[top] first."
+  },
+  {
+    "id": "u2-q13",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 13,
+    "question": "Which of the following is drawback of stacks",
+    "options": [
+      "Allows elements to be inserted through one end top",
+      "Allows elements to be deleted through one end top",
+      "Display works in the order from the top end",
+      "Stack does not allow random access to element"
+    ],
+    "correctIndex": 3,
+    "explanation": "A stack restricts access to the `top` end only, so arbitrary elements cannot be randomly accessed in O(1) without popping.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q14",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 14,
+    "question": "Which expression represents (A + B) * (C + D) in postfix notation?",
+    "options": [
+      "AB+CD+*",
+      "ABCD+*+",
+      "+AB+CD*",
+      "AB+*CD+"
+    ],
+    "correctIndex": 0,
+    "explanation": "`(A + B)` -> `AB+`, `(C + D)` -> `CD+`, and multiplying them gives `AB+CD+*`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q15",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 15,
+    "question": "The associativity of +, -, *, and / is generally:",
+    "options": [
+      "Right to left",
+      "Top to bottom",
+      "Left to right",
+      "Random"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard arithmetic operators `+`, `-`, `*`, and `/` associate from left to right.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q16",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 16,
+    "question": "What should happen when a closing parenthesis) is encountered during infix-to-postfix conversion?",
+    "options": [
+      "Push it onto the stack",
+      "Push it onto the stack",
+      "Ignore it",
+      "Ignore it"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard algorithm: when `)` is encountered, pop and output operators until the matching `(` is popped and discarded. Flagged: the source PDF lists duplicate options ('Push it onto the stack' ×2 and 'Ignore it' ×2).",
+    "uncertain": true,
+    "uncertainReason": "Source PDF contains duplicate options ('Push it onto the stack' / 'Ignore it') and omits the standard correct option (pop operators until matching '(' is found)."
+  },
+  {
+    "id": "u2-q17",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 17,
+    "question": "According to the associativity rule, A ^ B ^ C is interpreted as:",
+    "options": [
+      "(A ^ B) ^ C",
+      "(A ^ C) ^ B",
+      "A ^ (B ^ C)",
+      "A ^ B + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Exponentiation (`^`) is right-associative, so `A ^ B ^ C` groups as `A ^ (B ^ C)`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q18",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 18,
+    "question": "While evaluating a postfix expression, when an operator is encountered, the algorithm generally:",
+    "options": [
+      "Pushes the operator onto the stack",
+      "Pops required operands, applies the operator, and pushes the result",
+      "Deletes the entire stack",
+      "Ignores the operator"
+    ],
+    "correctIndex": 1,
+    "explanation": "In postfix evaluation, encountering an operator pops the required operands, computes the result, and pushes it back.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q19",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 19,
+    "question": "After completely evaluating a valid postfix expression, the stack should contain:",
+    "options": [
+      "Empty",
+      "Exactly one element",
+      "Two elements",
+      "All operands"
+    ],
+    "correctIndex": 1,
+    "explanation": "At the end of evaluating a valid postfix expression, only the final computed result (1 element) remains on the stack.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q20",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 20,
+    "question": "Evaluate the postfix expression 5 6 2 + * 12 4 / -",
+    "options": [
+      "37",
+      "36",
+      "35",
+      "38"
+    ],
+    "correctIndex": 0,
+    "explanation": "Evaluating `5 6 2 + * 12 4 / -`: `6+2=8`, `5*8=40`, `12/4=3`, `40-3=37`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q21",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 21,
+    "question": "Which of the following is essential in a recursive function?",
+    "options": [
+      "Loop condition",
+      "Array",
+      "Base condition",
+      "Pointer"
+    ],
+    "correctIndex": 2,
+    "explanation": "A base condition is essential to stop recursive calls and prevent infinite recursion.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q22",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 22,
+    "question": "Which data structure is used to manage recursive function calls?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Array",
+      "Linked List"
+    ],
+    "correctIndex": 1,
+    "explanation": "The runtime call stack stores activation records (return addresses, parameters, local variables) for recursive calls.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q23",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 23,
+    "question": "Which of the following is the correct recursive statement for Fibonacci numbers?",
+    "options": [
+      "fib(n) = fib(n-1)",
+      "fib(n) = fib(n-1) + fib(n-2)",
+      "fib(n) = n * fib(n-1)",
+      "fib(n) = fib(n+1) + fib(n-2)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each Fibonacci number (for n >= 2) is the sum of the two preceding ones: `fib(n) = fib(n-1) + fib(n-2)`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q24",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 24,
+    "question": "What is the minimum number of moves required to solve Tower of Hanoi with 3 disks?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "For 3 disks, the minimum number of moves is `2³ - 1 = 7`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q25",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 25,
+    "question": "What is the value of sum(4) for a function defined as sum(n) = n + sum(n-1), with sum(1) = 1?",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "16"
+    ],
+    "correctIndex": 1,
+    "explanation": "`sum(4) = 4 + sum(3) = 4 + 3 + 2 + 1 = 10`.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q26",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 26,
+    "question": "What is the formula for the minimum number of moves required for n disks in Tower of Hanoi?",
+    "options": [
+      "n²",
+      "2n",
+      "2ⁿ - 1",
+      "n!"
+    ],
+    "correctIndex": 2,
+    "explanation": "Solving Tower of Hanoi for `n` disks requires a minimum of `2ⁿ - 1` moves.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q27",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 27,
+    "question": "What happens if a recursive function has no proper base condition?",
+    "options": [
+      "It executes only once",
+      "It automatically terminates",
+      "It may cause stack overflow",
+      "It produces an array"
+    ],
+    "correctIndex": 2,
+    "explanation": "Without a reachable base condition, recursion continues indefinitely until the call stack overflows.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q28",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 28,
+    "question": "Which data structure is commonly used to check whether parentheses in an expression are balanced?",
+    "options": [
+      "Queue",
+      "Array",
+      "Stack",
+      "Linked List"
+    ],
+    "correctIndex": 2,
+    "explanation": "A stack tracks opening brackets and matches each closing bracket against the most recent unclosed opener.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q29",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 29,
+    "question": "What is the purpose of the peek() operation in a stack?",
+    "options": [
+      "To insert an element",
+      "To delete the top element",
+      "To view the top element without removing it",
+      "To delete all elements"
+    ],
+    "correctIndex": 2,
+    "explanation": "`peek()` returns the top element of the stack without modifying or removing it.",
+    "uncertain": false
+  },
+  {
+    "id": "u2-q30",
+    "unit": 2,
+    "unitTitle": "Linear Data Structures – Stacks",
+    "number": 30,
+    "question": "In Tower of Hanoi, what should be done before moving the largest disk?",
+    "options": [
+      "Move the largest disk directly",
+      "Move the n-1 disks to the auxiliary rod",
+      "Move all disks to the destination",
+      "Remove the smallest disk"
+    ],
+    "correctIndex": 1,
+    "explanation": "To move the largest (nth) disk to the destination rod, the top `n-1` disks must first be moved to the auxiliary rod.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q1",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 1,
+    "question": "Principle followed by queue is",
+    "options": [
+      "LIFO",
+      "FIFO",
+      "FILO",
+      "LOFI"
+    ],
+    "correctIndex": 1,
+    "explanation": "A queue follows First In, First Out (FIFO): elements are removed in the order they were inserted.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q2",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 2,
+    "question": "A data structure in which elements can be inserted or deleted at/from both ends but not in the middle is?",
+    "options": [
+      "Queue",
+      "Circular queue",
+      "Dequeue",
+      "Priority queue"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Dequeue (double-ended queue) allows insertion and deletion at both front and rear ends, but not in the middle.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q3",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 3,
+    "question": "What is the need for a circular queue?",
+    "options": [
+      "effective usage of memory",
+      "easier computations",
+      "to delete elements based on priority",
+      "implement LIFO principle in queues"
+    ],
+    "correctIndex": 0,
+    "explanation": "A circular queue reuses freed slots at the front of the array by wrapping `rear` around, making effective use of memory.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q4",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 4,
+    "question": "P, Q, R. S and T are standing in a queue. R is standing between P and T. P is just behind Q and Q is second in the queue. Who is second last in the queue?",
+    "options": [
+      "R",
+      "P",
+      "T",
+      "S"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q is 2nd, P is just behind Q (3rd), R is between P and T (4th and 5th), so S is 1st: S, Q, P, R, T. Second last is R.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q5",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 5,
+    "question": "A queue can accommodate a maximum of six elements. What will happen after ADD operation takes place with the following data: front = 2 rear = 4",
+    "options": [
+      "front = 2 rear = 5",
+      "front = 3 rear = 5",
+      "front = 3 rear = 4",
+      "front = 2 rear = 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adding an element to a linear queue increments `rear` by 1 (`4 -> 5`) while `front` remains `2`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q6",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 6,
+    "question": "In a queue, deletion of an element takes place from:",
+    "options": [
+      "Rear",
+      "Middle",
+      "Front",
+      "Any position"
+    ],
+    "correctIndex": 2,
+    "explanation": "In a queue, deletions (dequeue) occur at the `front` end.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q7",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 7,
+    "question": "In C, a queue implemented using a structure generally contains:",
+    "options": [
+      "Array and front/rear variables",
+      "Only an array",
+      "Only pointers",
+      "Only front variable"
+    ],
+    "correctIndex": 0,
+    "explanation": "A structure-based array queue stores the data array along with `front` and `rear` index variables.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q8",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 8,
+    "question": "Underflow in a queue occurs when:",
+    "options": [
+      "An insertion is attempted in a full queue",
+      "A deletion is attempted in an empty queue",
+      "Front equals rear",
+      "Rear is greater than front"
+    ],
+    "correctIndex": 1,
+    "explanation": "Queue underflow occurs when trying to delete (dequeue) from an empty queue.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q9",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 9,
+    "question": "A queue currently contains one element. Which statement is true?",
+    "options": [
+      "front = rear",
+      "front > rear",
+      "rear = -1",
+      "front = -1"
+    ],
+    "correctIndex": 0,
+    "explanation": "When a non-empty queue holds exactly one element, `front` and `rear` point to that same index (`front = rear`).",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q10",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 10,
+    "question": "If front = 3 and rear = 7, the number of elements in the queue is:",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation": "The number of elements from index `front` to `rear` inclusive is `rear - front + 1 = 7 - 3 + 1 = 5`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q11",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 11,
+    "question": "Which operation is used to insert an element into a queue?",
+    "options": [
+      "Delete",
+      "Push",
+      "Enqueue",
+      "Pop"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inserting an element into a queue is called `Enqueue`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q12",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 12,
+    "question": "Consider the functions below (MAX = 5):\nvoid enqueue(int x) {\nif (rear == MAX-1) { printf(\"Overflow\"); return; }\nif (front == -1) front = 0;\nq[++rear] = x;\n}\nint dequeue() {\nif (front==-1 || front>rear) { printf(\"Underflow\"); return -1; }\nreturn q[front++];\n}\nStarting with front = rear = -1, the calls enqueue(10); enqueue(20); enqueue(30);\ndequeue(); are executed in order. What is the value of front afterwards?",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Three enqueues set `front = 0, rear = 2`. One `dequeue()` returns `q[front++]`, advancing `front` from `0` to `1`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q13",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 13,
+    "question": "MAX = 5. Using the enqueue()/dequeue() functions from Q3, the following calls run in order: enqueue(10); enqueue(20); enqueue(30); enqueue(40); enqueue(50); dequeue(); dequeue(); enqueue(60); What happens on the final enqueue(60)?",
+    "options": [
+      "60 is stored at index 0, reusing the freed slot",
+      "“Overflow” is printed, even though indices 0 and 1 are actually free",
+      "“Underflow” is printed",
+      "front is automatically reset to -1"
+    ],
+    "correctIndex": 1,
+    "explanation": "After 5 enqueues, `rear == MAX - 1` (4). Even after 2 dequeues free indices 0 and 1, linear queue sees `rear == MAX - 1` and prints Overflow.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q14",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 14,
+    "question": "In a circular queue of size MAX, after inserting at index MAX-1, the next rear position is computed as:",
+    "options": [
+      "rear = rear + 1",
+      "rear = 0",
+      "rear = (rear + 1) % MAX",
+      "rear = MAX"
+    ],
+    "correctIndex": 2,
+    "explanation": "Circular wrap-around computes `rear = (rear + 1) % MAX`, wrapping `MAX - 1` back to `0`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q15",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 15,
+    "question": "Using the “keep one slot free” method, a circular queue is considered FULL when:",
+    "options": [
+      "front == rear",
+      "(rear + 1) % MAX == front",
+      "rear == MAX – 1",
+      "front == 0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reserving one empty slot distinguishes full from empty: the queue is full when `(rear + 1) % MAX == front`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q16",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 16,
+    "question": "In a priority queue, which element is removed first?",
+    "options": [
+      "The element that was inserted first",
+      "The element that was inserted last",
+      "The element with the highest priority, regardless of arrival order",
+      "A randomly chosen element"
+    ],
+    "correctIndex": 2,
+    "explanation": "A priority queue always removes the element with the highest priority first, regardless of insertion order.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q17",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 17,
+    "question": "In an ASCENDING priority queue, elements are removed in which order?",
+    "options": [
+      "Largest value leaves first",
+      "Smallest value leaves first",
+      "Same order as insertion",
+      "Reverse of insertion order, always"
+    ],
+    "correctIndex": 1,
+    "explanation": "In an ascending priority queue, smaller key values have higher priority and leave first.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q18",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 18,
+    "question": "What is a linked list?",
+    "options": [
+      "A collection of elements stored in contiguous memory",
+      "A collection of nodes connected using pointers",
+      "A collection of arrays",
+      "A collection of functions"
+    ],
+    "correctIndex": 1,
+    "explanation": "A linked list is a linear collection of nodes linked together via pointers, not necessarily contiguous in memory.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q19",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 19,
+    "question": "A node in a singly linked list generally contains_____________",
+    "options": [
+      "Only data",
+      "Only a pointer",
+      "Data and a pointer to the next node",
+      "Two data fields only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each node in a singly linked list stores a data field and a `next` pointer to the following node.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q20",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 20,
+    "question": "In a singly linked list, the last node contains",
+    "options": [
+      "Address of the first node",
+      "Address of the previous node",
+      "NULL in its next field",
+      "Zero in its data field"
+    ],
+    "correctIndex": 2,
+    "explanation": "The last node of a singly linked list has `NULL` in its `next` pointer to mark the end of the list.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q21",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 21,
+    "question": "Which pointer is used to access the first node of a linked list?",
+    "options": [
+      "NULL",
+      "HEAD",
+      "TAIL",
+      "TEMP"
+    ],
+    "correctIndex": 1,
+    "explanation": "The `HEAD` pointer stores the address of the first node of the linked list.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q22",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 22,
+    "question": "The main advantage of a linked list over an array is",
+    "options": [
+      "Faster random access",
+      "Dynamic memory allocation",
+      "Less memory for every element",
+      "Elements are stored contiguously"
+    ],
+    "correctIndex": 1,
+    "explanation": "Linked lists allocate nodes dynamically at runtime, allowing growth/shrinking without preallocating a fixed block.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q23",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 23,
+    "question": "Which declaration correctly represents a node of a singly linked list in C?",
+    "options": [
+      "struct node { int data; struct node *next; };",
+      "struct node { int data; int next; };",
+      "struct node { int data; struct node next; };",
+      "struct node { int *data; int next; };"
+    ],
+    "correctIndex": 0,
+    "explanation": "A self-referential node struct requires `int data; struct node *next;`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q24",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 24,
+    "question": "struct node *p; p = (struct node *)malloc(sizeof(struct node)); What does p contain after successful execution?",
+    "options": [
+      "Data value of the node",
+      "Address of dynamically allocated memory",
+      "Address of the first node",
+      "NULL"
+    ],
+    "correctIndex": 1,
+    "explanation": "On success, `malloc()` returns the starting memory address of the newly allocated node on the heap.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q25",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 25,
+    "question": "Which statement correctly assigns NULL to the next field of a node pointed to by p?",
+    "options": [
+      "p.next = NULL;",
+      "p->next = NULL;",
+      "p->next == NULL;",
+      "*p.next = NULL;"
+    ],
+    "correctIndex": 1,
+    "explanation": "Since `p` is a pointer to `struct node`, its `next` field is set via `p->next = NULL;`.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q26",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 26,
+    "question": "Which of the following is NOT true about linked lists?",
+    "options": [
+      "They use dynamic memory allocation",
+      "They allow efficient insertion/deletion",
+      "They require contiguous memory",
+      "They can represent stacks and queues"
+    ],
+    "correctIndex": 2,
+    "explanation": "Linked lists do NOT require contiguous memory; nodes can reside anywhere in the heap.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q27",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 27,
+    "question": "Deleting the last node in a singly linked list requires:",
+    "options": [
+      "Traversing the entire list",
+      "Direct pointer access",
+      "Constant time operation",
+      "No traversal"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a singly linked list with only `head`, deleting the last node requires traversing from `head` to the second-last node.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q28",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 28,
+    "question": "The purpose of a header node in a linked list is:",
+    "options": [
+      "To store the last element",
+      "To simplify insertion/deletion operations",
+      "To store the maximum element",
+      "To act as a temporary pointer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A dummy header node eliminates special-case handling for empty lists or head-node updates during insertion/deletion.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q29",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 29,
+    "question": "newnode->next = head; head = newnode; What operation is performed?",
+    "options": [
+      "Deletion of the first node",
+      "Insertion of a node at the beginning",
+      "Insertion of a node at the end",
+      "Traversal of the list"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pointing `newnode->next` to `head` and updating `head = newnode` inserts the node at the beginning.",
+    "uncertain": false
+  },
+  {
+    "id": "u3-q30",
+    "unit": 3,
+    "unitTitle": "Linear Data Structures – Queues",
+    "number": 30,
+    "question": "If head == NULL in a singly linked list, what does it indicate?",
+    "options": [
+      "The list contains one node",
+      "The list is full",
+      "The list is empty",
+      "The last node is deleted"
+    ],
+    "correctIndex": 2,
+    "explanation": "`head == NULL` means there are no nodes in the list (the list is empty).",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q1",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 1,
+    "question": "In a circular linked list, the link field of the last node points to:",
+    "options": [
+      "NULL",
+      "The first node",
+      "The previous node",
+      "A newly allocated node"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a circular linked list, the last node's link points back to the first node instead of `NULL`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q2",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 2,
+    "question": "A node in a doubly linked list normally contains:",
+    "options": [
+      "Data and one link",
+      "Data, previous link and next link",
+      "Only two data fields",
+      "Data and an index"
+    ],
+    "correctIndex": 1,
+    "explanation": "A doubly linked list node stores data plus two links: `prev` (previous node) and `next` (next node).",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q3",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 3,
+    "question": "In a circular doubly linked list, the next pointer of the last node points to:",
+    "options": [
+      "NULL",
+      "The first node",
+      "The previous node only",
+      "The root"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a circular doubly linked list, the last node's `next` points to the first node (and the first node's `prev` points to the last).",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q4",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 4,
+    "question": "Which operation is directly supported by the previous pointer of a doubly linked list?",
+    "options": [
+      "Forward traversal only",
+      "Backward traversal",
+      "Array indexing",
+      "Binary searching"
+    ],
+    "correctIndex": 1,
+    "explanation": "The `prev` pointer enables direct backward traversal from any node toward the head.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q5",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 5,
+    "question": "A tree is called a binary tree when each node has at most:",
+    "options": [
+      "One child",
+      "Two children",
+      "Three children",
+      "Four children"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each node in a binary tree can have at most two children (left and right).",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q6",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 6,
+    "question": "A node with no children in a tree is called a:",
+    "options": [
+      "Root",
+      "Internal node",
+      "Leaf node",
+      "Parent node"
+    ],
+    "correctIndex": 2,
+    "explanation": "A node with zero children (degree 0) is called a leaf node.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q7",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 7,
+    "question": "In a binary tree, the node at the topmost level is called the:",
+    "options": [
+      "Leaf",
+      "Root",
+      "Sibling",
+      "Thread"
+    ],
+    "correctIndex": 1,
+    "explanation": "The topmost node of a tree (with no parent) is the root.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q8",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 8,
+    "question": "Which traversal follows Root–Left–Right?",
+    "options": [
+      "Inorder",
+      "Postorder",
+      "Preorder",
+      "Level order"
+    ],
+    "correctIndex": 2,
+    "explanation": "Preorder traversal visits Root first, then Left subtree, then Right subtree.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q9",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 9,
+    "question": "Which traversal follows Left–Root–Right?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Reverse order"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inorder traversal visits Left subtree, then Root, then Right subtree.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q10",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 10,
+    "question": "Which traversal follows Left–Right–Root?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level order"
+    ],
+    "correctIndex": 2,
+    "explanation": "Postorder traversal visits Left subtree, then Right subtree, then Root.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q11",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 11,
+    "question": "In a circular singly linked list, which condition is suitable for detecting completion of a traversal when starting at head?",
+    "options": [
+      "current == NULL",
+      "current->next == NULL",
+      "current == head after the first visit",
+      "current->data == head->data"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because there is no `NULL` terminator, traversal stops when `current` returns to `head` after the first step.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q12",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 12,
+    "question": "When inserting a new node X between nodes A and B in a doubly linked list, which set of updates is necessary?",
+    "options": [
+      "A->next=X and X->next=B only",
+      "X->prev=A and X->next=B only",
+      "A->next=X, X->prev=A, X->next=B and B->prev=X",
+      "A->prev=X and B->next=X only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inserting `X` between `A` and `B` requires updating all four links: `A->next=X`, `X->prev=A`, `X->next=B`, and `B->prev=X`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q13",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 13,
+    "question": "For an empty circular doubly linked list represented by a single pointer head, the usual initial value of head is:",
+    "options": [
+      "0 only after insertion",
+      "NULL",
+      "head->next",
+      "The last node"
+    ],
+    "correctIndex": 1,
+    "explanation": "An empty circular doubly linked list represented by `head` is initialized to `head = NULL`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q14",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 14,
+    "question": "Which statement best describes the advantage of a circular linked list over a linear singly linked list?",
+    "options": [
+      "It always uses less memory",
+      "It permits traversal from the last node to the first without NULL termination",
+      "It supports random access",
+      "It eliminates the need for pointers"
+    ],
+    "correctIndex": 1,
+    "explanation": "A circular linked list allows wrapping from the last node directly back to the first node without hitting `NULL`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q15",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 15,
+    "question": "If a binary tree is stored in an array using 1-based indexing(the array starts at index 1 instead of 0), the left and right children of node at index i are stored at:",
+    "options": [
+      "i+1 and i+2",
+      "2i and 2i+1",
+      "i/2 and 2i",
+      "2i+1 and 2i+2"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 1-based array indexing, node `i` has left child at `2i` and right child at `2i + 1`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q16",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 16,
+    "question": "In the linked representation of a binary tree, each node generally contains:",
+    "options": [
+      "Only data",
+      "Data and two child links",
+      "Three child links",
+      "Only one link"
+    ],
+    "correctIndex": 1,
+    "explanation": "A linked binary tree node holds data and two child pointers (`left` and `right`).",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q17",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 17,
+    "question": "A binary tree in which every node has either zero or exactly two children is called a:",
+    "options": [
+      "Complete binary tree",
+      "Strict binary tree",
+      "Skew tree",
+      "Threaded tree"
+    ],
+    "correctIndex": 1,
+    "explanation": "A strict (or full) binary tree has every node with either 0 or 2 children.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q18",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 18,
+    "question": "A complete binary tree is characterized by:",
+    "options": [
+      "Every node having two children",
+      "All levels completely full",
+      "All levels except possibly the last are full, with the last filled from left to right",
+      "Only one child at each node"
+    ],
+    "correctIndex": 2,
+    "explanation": "A complete binary tree has all levels completely filled except possibly the last, which is filled left to right.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q19",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 19,
+    "question": "A binary tree has root A, left child B and right child C. B has children D and E, while C has right child F. What is the preorder traversal?",
+    "options": [
+      "D B E A C F",
+      "A B D E C F",
+      "D E B F C A",
+      "A B C D E F"
+    ],
+    "correctIndex": 1,
+    "explanation": "Preorder (Root-Left-Right): A -> B -> D -> E -> C -> F.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q20",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 20,
+    "question": "For a binary tree with n nodes, the number of edges is:",
+    "options": [
+      "n",
+      "n+1",
+      "n-1",
+      "2n"
+    ],
+    "correctIndex": 2,
+    "explanation": "Every connected tree with `n` nodes has exactly `n - 1` edges.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q21",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 21,
+    "question": "A circular doubly linked list contains nodes A, B and C in that order. If head points to A, which relationship must hold?",
+    "options": [
+      "A->prev = NULL and C->next = NULL",
+      "A->prev = C and C->next = A",
+      "A->next = C and C->prev = A",
+      "B->next = NULL"
+    ],
+    "correctIndex": 1,
+    "explanation": "In circular doubly linked list A-B-C with head A, `A->prev` points to tail `C`, and `C->next` points to head `A`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q22",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 22,
+    "question": "While deleting node X from the middle of a doubly linked list, X->prev is P and X->next is N. Which operation correctly bypasses X?",
+    "options": [
+      "P->next=N and N->prev=P",
+      "P->prev=N and N->next=P",
+      "P->next=X and N->prev=X",
+      "X->prev=N and X->next=P"
+    ],
+    "correctIndex": 0,
+    "explanation": "To bypass `X` between `P` (`X->prev`) and `N` (`X->next`), set `P->next = N` and `N->prev = P`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q23",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 23,
+    "question": "Consider a circular singly linked list with head A and nodes A→B→C→A. To insert X after C, the correct link change is:",
+    "options": [
+      "X->next=C; C->next=A",
+      "X->next=A; C->next=X",
+      "C->next=A; A->next=X",
+      "A->next=X; X->next=C"
+    ],
+    "correctIndex": 1,
+    "explanation": "To insert `X` after tail `C` in `A->B->C->A`, set `X->next = A` and `C->next = X`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q24",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 24,
+    "question": "A binary tree has 7 nodes. Which traversal sequence can uniquely represent the tree only when combined with another suitable traversal?",
+    "options": [
+      "Preorder alone",
+      "Inorder alone",
+      "Postorder alone",
+      "Preorder and inorder together"
+    ],
+    "correctIndex": 3,
+    "explanation": "A binary tree can be uniquely reconstructed from `Inorder` combined with either `Preorder` or `Postorder`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q25",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 25,
+    "question": "For the binary tree with root A, left subtree rooted at B with children D and E, and right subtree rooted at C with children F and G, the postorder traversal is:",
+    "options": [
+      "A B D E C F G",
+      "D E B F G C A",
+      "D B E A F C G",
+      "D E B G F C A"
+    ],
+    "correctIndex": 1,
+    "explanation": "Postorder (Left-Right-Root): left subtree `D E B`, right subtree `F G C`, then root `A` -> `D E B F G C A`.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q26",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 26,
+    "question": "In a binary tree rooted at level 0, the maximum number of nodes at level k is",
+    "options": [
+      "k",
+      "2k",
+      "2^k",
+      "k^2"
+    ],
+    "correctIndex": 2,
+    "explanation": "With root at level 0, level `k` can have at most `2^k` nodes.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q27",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 27,
+    "question": "Which statement correctly explains why an array representation may be inefficient for a highly skewed binary tree?",
+    "options": [
+      "Arrays cannot store binary trees",
+      "Many array positions may remain unused between stored nodes",
+      "Linked representation requires more pointers",
+      "Traversal is impossible in arrays"
+    ],
+    "correctIndex": 1,
+    "explanation": "A skewed tree of height `n` requires an array of size up to `2^n - 1`, leaving most slots empty.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q28",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 28,
+    "question": "In a single-threaded binary tree, threads are generally used in:",
+    "options": [
+      "Both left and right NULL links of every node",
+      "Either the left or the right NULL links, depending on the threading scheme",
+      "Only the root node",
+      "Only nodes having two children"
+    ],
+    "correctIndex": 1,
+    "explanation": "A single-threaded binary tree replaces either only left `NULL` links (predecessor) or only right `NULL` links (successor).",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q29",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 29,
+    "question": "In a double-threaded binary tree, NULL links may be replaced by threads to:",
+    "options": [
+      "Only the root",
+      "Only the parent",
+      "The inorder predecessor and inorder successor",
+      "Only leaf nodes"
+    ],
+    "correctIndex": 2,
+    "explanation": "A double-threaded binary tree replaces left `NULL`s with inorder predecessor threads and right `NULL`s with inorder successor threads.",
+    "uncertain": false
+  },
+  {
+    "id": "u4-q30",
+    "unit": 4,
+    "unitTitle": "Linked Lists and Trees",
+    "number": 30,
+    "question": "A typical doubly threaded binary-tree node needs indicator fields because its two link fields may represent:",
+    "options": [
+      "Only data values",
+      "Either child links or inorder predecessor/successor threads",
+      "Only parent links",
+      "Array indices only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Boolean/indicator flags distinguish whether each link points to an actual child or is an inorder thread.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q1",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 1,
+    "question": "In a Binary Search Tree (BST), the values in the left subtree of a node are generally:",
+    "options": [
+      "Greater than the node",
+      "Less than the node",
+      "Equal to the node",
+      "Unrelated to the node"
+    ],
+    "correctIndex": 1,
+    "explanation": "By BST property, all keys in a node's left subtree are strictly less than the node's key.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q2",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 2,
+    "question": "In a BST, the values in the right subtree of a node are generally:",
+    "options": [
+      "Less than the node",
+      "Greater than the node",
+      "Always zero",
+      "Always equal to the root"
+    ],
+    "correctIndex": 1,
+    "explanation": "By BST property, all keys in a node's right subtree are greater than the node's key.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q3",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 3,
+    "question": "Which traversal of a Binary Search Tree gives the elements in sorted order?",
+    "options": [
+      "Preorder",
+      "Postorder",
+      "Inorder",
+      "Level order"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inorder traversal (Left-Root-Right) visits BST elements in ascending sorted order.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q4",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 4,
+    "question": "Which node is inserted first while constructing a Binary Search Tree?",
+    "options": [
+      "Leaf node",
+      "Root node",
+      "Smallest node",
+      "Largest node"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first element inserted into an empty BST becomes the root node.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q5",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 5,
+    "question": "An expression tree is mainly used to represent:",
+    "options": [
+      "Arithmetic expressions",
+      "Graph edges",
+      "Hash tables",
+      "Linked lists"
+    ],
+    "correctIndex": 0,
+    "explanation": "Expression trees represent arithmetic/logical expressions with operators as internal nodes and operands as leaves.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q6",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 6,
+    "question": "In an expression tree, the leaf nodes normally contain:",
+    "options": [
+      "Operators",
+      "Operands",
+      "Pointers only",
+      "Hash values"
+    ],
+    "correctIndex": 1,
+    "explanation": "In an expression tree, operands are stored at the leaf nodes and operators at internal nodes.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q7",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 7,
+    "question": "A graph consists mainly of:",
+    "options": [
+      "Rows and columns",
+      "Vertices and edges",
+      "Roots and leaves",
+      "Keys and hash values"
+    ],
+    "correctIndex": 1,
+    "explanation": "A graph `G = (V, E)` consists of a set of vertices `V` and a set of edges `E`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q8",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 8,
+    "question": "A graph in which edges have a direction is called a:",
+    "options": [
+      "Undirected graph",
+      "Directed graph",
+      "Complete tree",
+      "Binary graph"
+    ],
+    "correctIndex": 1,
+    "explanation": "A graph whose edges have orientation (arrows) is called a directed graph (digraph).",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q9",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 9,
+    "question": "Which matrix is commonly used to represent connections between vertices of a graph?",
+    "options": [
+      "Identity matrix",
+      "Adjacency matrix",
+      "Diagonal matrix",
+      "Sparse polynomial matrix"
+    ],
+    "correctIndex": 1,
+    "explanation": "An adjacency matrix `A[i][j]` represents whether an edge exists between vertex `i` and vertex `j`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q10",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 10,
+    "question": "The main purpose of a hash function is to:",
+    "options": [
+      "Sort data",
+      "Convert a key into a table index",
+      "Traverse a tree",
+      "Delete a graph vertex"
+    ],
+    "correctIndex": 1,
+    "explanation": "A hash function maps a search key to an integer index in the hash table.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q11",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 11,
+    "question": "While searching for a value in a BST, if the search value is smaller than the current node, the search continues in the:",
+    "options": [
+      "Right subtree",
+      "Left subtree",
+      "Root only",
+      "Both subtrees"
+    ],
+    "correctIndex": 1,
+    "explanation": "If the target key is smaller than the current node's key, BST search moves to the left subtree.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q12",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 12,
+    "question": "When inserting a new value into a BST, the new node is normally inserted as a:",
+    "options": [
+      "Root always",
+      "Leaf node",
+      "Parent of the root",
+      "Random node"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard BST insertion always places the newly inserted key as a new leaf node.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q13",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 13,
+    "question": "A BST node having no children can be deleted by:",
+    "options": [
+      "Simply removing the node",
+      "Replacing the complete tree",
+      "Deleting the root",
+      "Adding another child"
+    ],
+    "correctIndex": 0,
+    "explanation": "A leaf node (0 children) in a BST is deleted simply by removing it and setting its parent's link to `NULL`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q14",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 14,
+    "question": "Which traversal of an expression tree produces a postfix expression?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level order"
+    ],
+    "correctIndex": 2,
+    "explanation": "Postorder traversal (Left-Right-Root) of an expression tree yields the postfix (RPN) expression.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q15",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 15,
+    "question": "Which traversal of an expression tree produces a prefix expression?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Reverse inorder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Preorder traversal (Root-Left-Right) of an expression tree yields the prefix expression.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q16",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 16,
+    "question": "In an adjacency matrix for an unweighted graph, a value 1 generally indicates:",
+    "options": [
+      "No connection",
+      "An edge exists",
+      "A vertex is deleted",
+      "The graph is empty"
+    ],
+    "correctIndex": 1,
+    "explanation": "In an unweighted graph's adjacency matrix, `1` denotes the presence of an edge (`0` denotes no edge).",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q17",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 17,
+    "question": "In adjacency-list representation, each vertex maintains:",
+    "options": [
+      "A list of its adjacent vertices",
+      "A complete matrix",
+      "Only its own value",
+      "A binary tree"
+    ],
+    "correctIndex": 0,
+    "explanation": "In an adjacency list, each vertex stores a linked list (or dynamic list) of its adjacent neighbors.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q18",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 18,
+    "question": "When two different keys produce the same hash table index, it is called:",
+    "options": [
+      "Traversal",
+      "Collision",
+      "Recursion",
+      "Sorting"
+    ],
+    "correctIndex": 1,
+    "explanation": "When two distinct keys hash to the same table slot, the event is called a collision.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q19",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 19,
+    "question": "Which technique handles hash collisions by storing collided elements in a linked list?",
+    "options": [
+      "Chaining",
+      "Inorder traversal",
+      "Binary search",
+      "Matrix representation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Separate chaining resolves collisions by maintaining a linked list of all keys that hash to each bucket.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q20",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 20,
+    "question": "In linear probing, when a collision occurs, the algorithm generally checks:",
+    "options": [
+      "The root node",
+      "The next available table position",
+      "A random tree",
+      "The previous graph vertex only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Linear probing resolves a collision by sequentially checking the next available slot `(h(k) + i) % m`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q21",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 21,
+    "question": "A BST contains 50, 30, 70, 20 and 40. What is the left child of 50?",
+    "options": [
+      "20",
+      "30",
+      "40",
+      "70"
+    ],
+    "correctIndex": 1,
+    "explanation": "In BST `{50, 30, 70, 20, 40}`, `50` is the root and `30` (< 50) is its left child.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q22",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 22,
+    "question": "A BST contains 50, 30, 70, 20, 40, 60 and 80. What is its inorder traversal?",
+    "options": [
+      "50, 30, 20, 40, 70, 60, 80",
+      "20, 30, 40, 50, 60, 70, 80",
+      "20, 40, 30, 60, 80, 70, 50",
+      "50, 70, 80, 60, 30, 40, 20"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inorder traversal of a BST yields the sorted sequence: `20, 30, 40, 50, 60, 70, 80`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q23",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 23,
+    "question": "When deleting a BST node having two children, it can be replaced by its:",
+    "options": [
+      "Inorder successor or predecessor",
+      "Root only",
+      "Any random node",
+      "Left child only"
+    ],
+    "correctIndex": 0,
+    "explanation": "A BST node with two children is replaced by either its inorder successor (min in right subtree) or inorder predecessor (max in left subtree).",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q24",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 24,
+    "question": "For the expression (A+B)*C, what is the root of its expression tree?",
+    "options": [
+      "A",
+      "+",
+      "*",
+      "C"
+    ],
+    "correctIndex": 2,
+    "explanation": "In `(A+B)*C`, `*` is the top-level operator evaluated last, so `*` is the root of the expression tree.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q25",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 25,
+    "question": "For the expression (A+B)*C, which is the postfix expression?",
+    "options": [
+      "+AB*C",
+      "AB+C*",
+      "ABC+*",
+      "*+ABC"
+    ],
+    "correctIndex": 1,
+    "explanation": "`(A+B)*C` in postfix is `AB+C*`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q26",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 26,
+    "question": "For an undirected graph with vertices A, B and C, if edges are A-B and B-C, how many entries containing 1 appear in its adjacency matrix?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each undirected edge contributes two `1`s (`A[i][j]` and `A[j][i]`), so 2 edges (`A-B`, `B-C`) produce `4` entries containing `1`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q27",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 27,
+    "question": "Which graph representation is generally more memory-efficient for a graph having very few edges?",
+    "options": [
+      "Adjacency matrix",
+      "Adjacency list",
+      "Full matrix only",
+      "Binary tree representation"
+    ],
+    "correctIndex": 1,
+    "explanation": "For sparse graphs (few edges), an adjacency list uses `O(V + E)` space instead of `O(V²)` for a matrix.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q28",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 28,
+    "question": "A hash table has size 10 and uses h(k) = k % 10. At which index will key 37 be stored if there is no collision?",
+    "options": [
+      "3",
+      "7",
+      "10",
+      "37"
+    ],
+    "correctIndex": 1,
+    "explanation": "`h(37) = 37 % 10 = 7`, so key 37 is stored at index `7`.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q29",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 29,
+    "question": "A hash table of size 10 uses h(k) = k % 10. Keys 25 and 35 both map to index 5. This situation is called:",
+    "options": [
+      "Overflow",
+      "Collision",
+      "Traversal",
+      "Underflow"
+    ],
+    "correctIndex": 1,
+    "explanation": "`25 % 10 = 5` and `35 % 10 = 5`; two keys mapping to the same index is a collision.",
+    "uncertain": false
+  },
+  {
+    "id": "u5-q30",
+    "unit": 5,
+    "unitTitle": "Binary Search Tree, Expression Tree, Graphs and Hashing",
+    "number": 30,
+    "question": "A hash table uses h(k) = k % 10 with linear probing. If index 5 is occupied when key 25 is inserted, which position is checked next?",
+    "options": [
+      "4",
+      "5 again",
+      "6",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "With linear probing, if index 5 is occupied, the next position checked is `(5 + 1) % 10 = 6`.",
+    "uncertain": false
+  }
+]
